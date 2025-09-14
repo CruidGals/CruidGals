@@ -1,11 +1,11 @@
-## Hi there 👋
+## Hi, I'm Kyle 👋
 
 <!--
 **CruidGals/CruidGals** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
+
 - 🌱 I’m currently learning ...
 - 👯 I’m looking to collaborate on ...
 - 🤔 I’m looking for help with ...
@@ -14,3 +14,18 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+### 🔭 I’m currently working on ...
+
+- **[Tetris DQN](https://github.com/CruidGals/tetris-dqn)**: An AI that learns how to play Tetris from virtually no knowledge of the game.
+  - Python, PyTorch, TensorBoard, YAML
+- **Humanoid Robot Locomotion Controller**: Training a humanoid robot how to walk in simulation, and testing it in real-life
+  - Isaac Lab, Python, Blender, ROS2, TCP/UDP Sockets
+ 
+### 🌱 I’m currently learning ...
+
+- **TypeScript**, **Next.js**, **NestJS**, **MongoDB**, **PostgreSQL**
+
+### 💡 My interests are ...
+
+- Artificial Intelligence, Robotics, Generative AI, Mobile Development, Video Games, Rubik's Cube
