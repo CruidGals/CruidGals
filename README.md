@@ -17,6 +17,8 @@ Here are some ideas to get you started:
 
 ### 🔭 I’m currently working on ...
 
+- **[Rubik's Cube Agent](https://github.com/CruidGals/rubiks-cube-agent)**: A 3D Rubik's cube simulator that will utilize Agentic AI to critique and improve your speedsolving.
+  - Vue.js, Typescript, Three.js, TresJS
 - **[Tetris DQN](https://github.com/CruidGals/tetris-dqn)**: An AI that learns how to play Tetris from virtually no knowledge of the game.
   - Python, PyTorch, TensorBoard, YAML
 - **Humanoid Robot Locomotion Controller**: Training a humanoid robot how to walk in simulation, and testing it in real-life
